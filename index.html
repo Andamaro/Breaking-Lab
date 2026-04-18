@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Breaking Lab</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Serif+Display:ital@0;1&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+<script src="https://3dmol.csb.pitt.edu/build/3Dmol-min.js"></script>
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" type="image/png" href="icono.png">
+</head>
+<body>
+
+<canvas id="explosion-canvas"></canvas>
+<div class="explosion-msg" id="explosion-msg">
+  <div class="explosion-icon"></div>
+  <h2>¡Sin reacción!</h2>
+  <p id="explosion-text">Estos reactivos no forman<br>ningún compuesto conocido.</p>
+</div>
+
+<div class="app">
+
+  <header>
+    <div class="logo">
+      <span class="logo-text">Breaking <em>Lab</em></span>
+    </div>
+    <div class="header-right">
+      <span class="status-dot"></span>Laboratorio Virtual<br>
+      Simulador de Reacciones
+    </div>
+  </header>
+
+  <div class="workspace">
+
+    <!-- ── SIDEBAR ── -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        Reactivos
+        <span class="sidebar-hint">toca para añadir</span>
+      </div>
+      <div id="reactivos-list"></div>
+      <div class="selected-counter" id="selected-counter" style="display:none">
+        <span id="counter-text">0 seleccionados</span>
+        <span class="count-pill" id="count-pill">0</span>
+      </div>
+      <button class="clear-btn" onclick="resetAll()">↺ Limpiar todo</button>
+    </aside>
+
+    <!-- ── MAIN ── -->
+    <main class="main-area">
+
+      <!-- Reaction Stage -->
+      <div class="reaction-stage" id="reaction-stage">
+        <div class="section-label">Área de Reacción</div>
+        <div class="beaker-row" id="beaker-row">
+          <div class="react-group" id="react-group">
+            <button class="react-btn" id="btn-reaccionar" disabled onclick="reaccionar()">⚗ Reaccionar</button>
+          </div>
+          <div class="thermo-wrap">
+            <div class="thermo-lbl">Temp.</div>
+            <svg class="thermo-svg" viewBox="0 0 30 115" fill="none" id="thermo-svg">
+              <rect x="12" y="5" width="6" height="74" rx="3" fill="rgba(0,0,0,0.04)" stroke="#d1d9e6" stroke-width="1.2"/>
+              <circle cx="15" cy="92" r="9" fill="rgba(0,0,0,0.03)" stroke="#d1d9e6" stroke-width="1.2"/>
+              <circle id="thermo-bulb" cx="15" cy="92" r="7" fill="#0891b2"/>
+              <rect id="thermo-col" x="13" y="52" width="4" height="40" rx="2" fill="#0891b2"/>
+              <line x1="18" y1="14" x2="22" y2="14" stroke="#d1d9e6" stroke-width="1"/>
+              <line x1="18" y1="28" x2="22" y2="28" stroke="#d1d9e6" stroke-width="1"/>
+              <line x1="18" y1="42" x2="22" y2="42" stroke="#d1d9e6" stroke-width="1"/>
+              <line x1="18" y1="56" x2="22" y2="56" stroke="#d1d9e6" stroke-width="1"/>
+              <line x1="18" y1="70" x2="22" y2="70" stroke="#d1d9e6" stroke-width="1"/>
+            </svg>
+            <div class="thermo-reading" id="thermo-reading">25°C</div>
+            <div class="thermo-etype" id="thermo-type">—</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Result Panel -->
+      <div class="result-panel" id="result-panel">
+        <div class="result-title">Resultado de la Reacción</div>
+        <div id="result-content">
+          <div class="placeholder">
+            <div class="ph-icon">⚗️</div>
+            <p>Selecciona dos o más reactivos<br>del panel izquierdo para simular</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- History -->
+      <div class="history-section">
+        <div class="history-title">Historial de Reacciones</div>
+        <div class="history-list" id="history-list">
+          <div class="history-empty" id="history-empty">Aún no hay reacciones registradas</div>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+  <footer>
+    <p>// Breaking Lab · Laboratorio Virtual · Química General</p>
+    <p>32 reacciones · Web Audio · Termómetro · pH · Moléculas 3D · Historial</p>
+  </footer>
+</div>
+<!-- Botón flotante de info -->
+<button class="info-fab" id="btn-info" onclick="toggleInfoPanel()" title="Acerca del proyecto">?</button>
+
+<!-- Overlay -->
+<div class="info-overlay" id="info-overlay" onclick="closeInfoPanel()"></div>
+
+<!-- Panel lateral -->
+<aside class="info-panel" id="info-panel">
+
+  <div class="info-panel-header">
+    <span class="info-panel-title">Acerca de Breaking Lab</span>
+    <button class="info-close" onclick="closeInfoPanel()">✕</button>
+  </div>
+
+  <div class="info-panel-body">
+
+    <!-- INFO DEL PROYECTO -->
+    <details class="info-section" open>
+      <summary class="info-summary">• Sobre el proyecto</summary>
+      <div class="info-content">
+        <p>Breaking Lab es un simulador web de reacciones químicas desarrollado como proyecto de feria científica. Permite combinar reactivos virtuales y observar el resultado: ecuación balanceada, tipo de reacción, cambio de temperatura, pH y estructura molecular 3D.</p>
+        <div class="info-meta">
+          <span class="info-chip">HTML · CSS · JS</span>
+          <span class="info-chip">PubChem API</span>
+          <span class="info-chip">Web Audio API</span>
+        </div>
+      </div>
+    </details>
+
+    <!-- CRÉDITOS -->
+    <details class="info-section">
+      <summary class="info-summary">• Créditos</summary>
+      <div class="info-content">
+        <div class="credit-card">
+          <div class="credit-name">Andrés Cruz Guzmán</div>
+          <div class="credit-name">Jorge Antonet López Figueroa</div>
+          <div class="credit-name">Henry Brandon Regalado Terán</div>
+          <div class="credit-name">Jore Yael Parada Sánchez</div>
+          <div class="credit-name">Luis Erasto Altamirano Santiago</div>
+          <div class="credit-name">Mtra. Irma Flor López Guerra</div>
+        </div>
+      </div>
+    </details>
+
+    <!-- GLOSARIO -->
+    <details class="info-section">
+      <summary class="info-summary">• Glosario</summary>
+      <div class="info-content">
+        <dl class="glosario">
+          <dt>Reactivo</dt>
+          <dd>Sustancia que participa en una reacción química y se transforma en producto.</dd>
+
+          <dt>Producto</dt>
+          <dd>Sustancia resultante de una reacción química.</dd>
+
+          <dt>Reacción exotérmica</dt>
+          <dd>Reacción que libera calor al entorno. El termómetro sube (ΔT positivo).</dd>
+
+          <dt>Reacción endotérmica</dt>
+          <dd>Reacción que absorbe calor del entorno. El termómetro baja (ΔT negativo).</dd>
+
+          <dt>pH</dt>
+          <dd>Escala del 0 al 14 que mide acidez o basicidad. pH &lt; 7 = ácido, pH 7 = neutro, pH &gt; 7 = básico.</dd>
+
+          <dt>Precipitado</dt>
+          <dd>Sólido insoluble que se forma y cae al fondo de la solución durante una reacción.</dd>
+
+          <dt>Óxido-Reducción (Redox)</dt>
+          <dd>Reacción donde un elemento cede electrones (se oxida) y otro los gana (se reduce).</dd>
+
+          <dt>Neutralización</dt>
+          <dd>Reacción entre un ácido y una base que produce sal y agua.</dd>
+
+          <dt>Ecuación balanceada</dt>
+          <dd>Ecuación química donde el número de átomos de cada elemento es igual en reactivos y productos.</dd>
+
+          <dt>CID (PubChem)</dt>
+          <dd>Identificador único de compuesto en la base de datos PubChem. Se usa para cargar el modelo 3D.</dd>
+
+          <dt>ΔT (Delta T)</dt>
+          <dd>Cambio de temperatura durante la reacción. Positivo = exotérmica, negativo = endotérmica.</dd>
+        </dl>
+      </div>
+    </details>
+
+    <!-- TIPOS DE REACCIÓN -->
+    <details class="info-section">
+      <summary class="info-summary">• Tipos de reacción</summary>
+      <div class="info-content">
+        <div class="tipo-row">
+          <span class="tipo-badge tipo-neutralizacion">Neutralización</span>
+          <p>Ácido + Base → Sal + Agua. Ej: HCl + NaOH → NaCl + H₂O</p>
+        </div>
+        <div class="tipo-row">
+          <span class="tipo-badge tipo-redox">Óxido-Reducción</span>
+          <p>Transferencia de electrones entre sustancias. Ej: Zn + 2 HCl → ZnCl₂ + H₂↑</p>
+        </div>
+        <div class="tipo-row">
+          <span class="tipo-badge tipo-precipitacion">Precipitación</span>
+          <p>Formación de un sólido insoluble en solución. Ej: AgNO₃ + NaCl → AgCl↓ + NaNO₃</p>
+        </div>
+        <div class="tipo-row">
+          <span class="tipo-badge tipo-sintesis">Síntesis</span>
+          <p>Dos o más sustancias se combinan en una sola. Ej: C + O₂ → CO₂</p>
+        </div>
+        <div class="tipo-row">
+          <span class="tipo-badge tipo-descomposicion">Descomposición</span>
+          <p>Una sustancia se separa en dos o más productos. Ej: 2 H₂O₂ → 2 H₂O + O₂↑</p>
+        </div>
+      </div>
+    </details>
+
+    <!-- SUGERENCIAS -->
+    <details class="info-section">
+      <summary class="info-summary">• Sugerencias de reacciones</summary>
+      <div class="info-content">
+        <p class="sugerencias-hint">Toca una sugerencia para cargar los reactivos automáticamente.</p>
+
+        <div class="sugerencia-group-label">Espectaculares para demostrar</div>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['Mg','O2'])">Mg + O₂ — Llama blanca cegadora</button>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['AgNO3','Cu'])">AgNO₃ + Cu — Plata metálica visible</button>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['H2O','KMnO4'])">KMnO₄ + H₂O — Color violeta intenso</button>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['H2O','H2O2'])">H₂O₂ — Descomposición con O₂</button>
+
+        <div class="sugerencia-group-label">Clásicas de laboratorio</div>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['HCl','NaOH'])">HCl + NaOH — Neutralización básica</button>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['AgNO3','NaCl'])">AgNO₃ + NaCl — Precipitado blanco</button>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['CaCO3','HCl'])">CaCO₃ + HCl — Efervescencia (tiza)</button>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['HCl','Zn'])">Zn + HCl — Burbujas de H₂</button>
+
+        <div class="sugerencia-group-label">Interesantes</div>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['Cu','H2SO4c'])">Cu + H₂SO₄ conc — Solución azul + SO₂</button>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['AgNO3','Fe'])">AgNO₃ + Fe — Solución marrón + Ag</button>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['CO2','H2O'])">CO₂ + H₂O — Ácido carbónico</button>
+        <button class="sugerencia-btn" onclick="cargarSugerencia(['CH4','O2'])">CH₄ + O₂ — Combustión metano</button>
+      </div>
+    </details>
+
+  </div>
+</aside>
+<script src="app.js"></script>
+</body>
+</html>

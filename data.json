@@ -1,0 +1,1512 @@
+{
+  "reactivos": [
+ { "id": "HCl",    "formula": "HCl",    "nombre": "Ácido clorhídrico",    "grupo": "acidos",  "color": "#4ade80" },
+{ "id": "H2SO4",  "formula": "H₂SO₄",  "nombre": "Ácido sulfúrico",       "grupo": "acidos",  "color": "#facc15" },
+{ "id": "H3PO4",  "formula": "H₃PO₄",  "nombre": "Ácido fosfórico",       "grupo": "acidos",  "color": "#fde68a" },
+{ "id": "H2SO4c", "formula": "H₂SO₄©", "nombre": "H₂SO₄ concentrado",    "grupo": "acidos",  "color": "#eab308" },
+{ "id": "H2O2",   "formula": "H₂O₂",   "nombre": "Peróxido de hidrógeno", "grupo": "acidos",  "color": "#bae6fd" },
+
+{ "id": "NaOH",   "formula": "NaOH",   "nombre": "Hidróxido de sodio",    "grupo": "bases",   "color": "#38bdf8" },
+{ "id": "KOH",    "formula": "KOH",    "nombre": "Hidróxido de potasio",  "grupo": "bases",   "color": "#7dd3fc" },
+{ "id": "NH3",    "formula": "NH₃",    "nombre": "Amoniaco",               "grupo": "bases",   "color": "#86efac" },
+
+{ "id": "Fe",     "formula": "Fe",     "nombre": "Hierro",                 "grupo": "metales", "color": "#fb923c" },
+{ "id": "Cu",     "formula": "Cu",     "nombre": "Cobre",                  "grupo": "metales", "color": "#f97316" },
+{ "id": "Zn",     "formula": "Zn",     "nombre": "Zinc",                   "grupo": "metales", "color": "#7dd3fc" },
+{ "id": "Mg",     "formula": "Mg",     "nombre": "Magnesio",               "grupo": "metales", "color": "#bfdbfe" },
+{ "id": "Al",     "formula": "Al",     "nombre": "Aluminio",               "grupo": "metales", "color": "#e2e8f0" },
+{ "id": "Ca",     "formula": "Ca",     "nombre": "Calcio",                 "grupo": "metales", "color": "#fef3c7" },
+
+{ "id": "O2",     "formula": "O₂",     "nombre": "Oxígeno",                "grupo": "gases",   "color": "#34d399" },
+{ "id": "CO2",    "formula": "CO₂",    "nombre": "Dióxido de carbono",    "grupo": "gases",   "color": "#fdba74" },
+{ "id": "NH3",    "formula": "NH₃",    "nombre": "Amoniaco",               "grupo": "gases",   "color": "#86efac" },
+{ "id": "CH4",    "formula": "CH₄",    "nombre": "Metano",                 "grupo": "gases",   "color": "#fcd34d" },
+
+{ "id": "NaCl",   "formula": "NaCl",   "nombre": "Cloruro de sodio",      "grupo": "sales",   "color": "#94a3b8" },
+{ "id": "AgNO3",  "formula": "AgNO₃",  "nombre": "Nitrato de plata",      "grupo": "sales",   "color": "#a78bfa" },
+{ "id": "BaCl2",  "formula": "BaCl₂",  "nombre": "Cloruro de bario",      "grupo": "sales",   "color": "#bbf7d0" },
+{ "id": "Na2CO3", "formula": "Na₂CO₃", "nombre": "Carbonato de sodio",    "grupo": "sales",   "color": "#93c5fd" },
+{ "id": "KMnO4",  "formula": "KMnO₄",  "nombre": "Permanganato de K",     "grupo": "sales",   "color": "#c084fc" },
+
+{ "id": "H2O",    "formula": "H₂O",    "nombre": "Agua",                   "grupo": "otros",   "color": "#60a5fa" },
+{ "id": "CaCO3",  "formula": "CaCO₃",  "nombre": "Carbonato de calcio",   "grupo": "otros",   "color": "#cbd5e1" },
+{ "id": "C",      "formula": "C",      "nombre": "Carbono",                "grupo": "otros",   "color": "#78716c" }
+
+  ],
+  "reacciones": {
+    "HCl|NaOH": {
+      "ecuacion": "HCl + NaOH → NaCl + H₂O",
+      "tipo": "neutralizacion",
+      "tipoLabel": "Neutralización",
+      "productos": [
+        {
+          "label": "NaCl",
+          "cid": "5234"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#40c870",
+      "observacion": "Sin gas · Solución clara · Exotérmica",
+      "descripcion": "Ácido fuerte + base fuerte → sal y agua. Libera calor, solución final neutra pH ≈ 7.",
+      "pH": 7,
+      "deltaT": 8,
+      "energia": "Exotérmica"
+    },
+    "H2SO4|NaOH": {
+      "ecuacion": "H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O",
+      "tipo": "neutralizacion",
+      "tipoLabel": "Neutralización",
+      "productos": [
+        {
+          "label": "Na₂SO₄",
+          "cid": "24430"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#50d870",
+      "observacion": "Calor intenso · Sin gas · Exotérmica",
+      "descripcion": "Ácido diprotónico necesita 2 mol NaOH. Muy exotérmica, puede calentar el recipiente notablemente.",
+      "pH": 7,
+      "deltaT": 14,
+      "energia": "Exotérmica"
+    },
+    "HCl|KOH": {
+      "ecuacion": "HCl + KOH → KCl + H₂O",
+      "tipo": "neutralizacion",
+      "tipoLabel": "Neutralización",
+      "productos": [
+        {
+          "label": "KCl",
+          "cid": "4873"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#40d080",
+      "observacion": "Sin gas · Solución neutra",
+      "descripcion": "Neutralización clásica ácido fuerte-base fuerte formando cloruro de potasio.",
+      "pH": 7,
+      "deltaT": 7,
+      "energia": "Exotérmica"
+    },
+    "H2SO4|KOH": {
+      "ecuacion": "H₂SO₄ + 2 KOH → K₂SO₄ + 2 H₂O",
+      "tipo": "neutralizacion",
+      "tipoLabel": "Neutralización",
+      "productos": [
+        {
+          "label": "K₂SO₄",
+          "cid": "24507"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#50d870",
+      "observacion": "Muy exotérmica · Sin gas",
+      "descripcion": "El ácido sulfúrico diprotónico neutralizado por hidróxido de potasio. Produce sulfato de potasio.",
+      "pH": 7,
+      "deltaT": 13,
+      "energia": "Exotérmica"
+    },
+    "H3PO4|NaOH": {
+      "ecuacion": "H₃PO₄ + 3 NaOH → Na₃PO₄ + 3 H₂O",
+      "tipo": "neutralizacion",
+      "tipoLabel": "Neutralización",
+      "productos": [
+        {
+          "label": "Na₃PO₄",
+          "cid": "14793"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#40c890",
+      "observacion": "Triprotónico · Sin gas",
+      "descripcion": "El ácido fosfórico tiene 3 hidrógenos ionizables. Requiere 3 mol de NaOH para neutralización completa.",
+      "pH": 7,
+      "deltaT": 10,
+      "energia": "Exotérmica"
+    },
+    "HCl|NH3": {
+      "ecuacion": "NH₃ + HCl → NH₄Cl",
+      "tipo": "neutralizacion",
+      "tipoLabel": "Neutralización",
+      "productos": [
+        {
+          "label": "NH₄Cl",
+          "cid": "25517"
+        }
+      ],
+      "colorHex": "#90e8a0",
+      "observacion": "Humo blanco de NH₄Cl visible",
+      "descripcion": "Base débil + ácido fuerte. Forma cloruro de amonio como polvo blanco visible en el aire.",
+      "pH": 5.5,
+      "deltaT": 6,
+      "energia": "Exotérmica"
+    },
+    "H2SO4|NH3": {
+      "ecuacion": "2 NH₃ + H₂SO₄ → (NH₄)₂SO₄",
+      "tipo": "neutralizacion",
+      "tipoLabel": "Neutralización",
+      "productos": [
+        {
+          "label": "(NH₄)₂SO₄",
+          "cid": "6097028"
+        }
+      ],
+      "colorHex": "#80e090",
+      "observacion": "Sal de amonio · Fertilizante",
+      "descripcion": "El sulfato de amonio es ampliamente usado como fertilizante nitrogenado en agricultura.",
+      "pH": 5,
+      "deltaT": 8,
+      "energia": "Exotérmica"
+    },
+    "HCl|Zn": {
+      "ecuacion": "Zn + 2 HCl → ZnCl₂ + H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "ZnCl₂",
+          "cid": "5727"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#d4c040",
+      "observacion": "Burbujas de H₂ · Zinc se disuelve",
+      "descripcion": "El zinc cede electrones al H⁺. Se libera H₂ gaseoso en abundancia.",
+      "pH": 3,
+      "deltaT": 5,
+      "energia": "Exotérmica"
+    },
+    "Fe|HCl": {
+      "ecuacion": "Fe + 2 HCl → FeCl₂ + H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "FeCl₂",
+          "cid": "24458"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#c8a040",
+      "observacion": "Hierro se disuelve · Burbujas H₂",
+      "descripcion": "El hierro desplaza al hidrógeno del ácido clorhídrico. Solución verde pálido de FeCl₂.",
+      "pH": 3,
+      "deltaT": 4,
+      "energia": "Exotérmica"
+    },
+    "HCl|Mg": {
+      "ecuacion": "Mg + 2 HCl → MgCl₂ + H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "MgCl₂",
+          "cid": "5360315"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#e0d060",
+      "observacion": "Reacción rápida · Mucho H₂",
+      "descripcion": "El magnesio es más reactivo que el zinc e hierro. La reacción es más rápida y vigorosa.",
+      "pH": 2.5,
+      "deltaT": 9,
+      "energia": "Exotérmica"
+    },
+    "Al|HCl": {
+      "ecuacion": "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "AlCl₃",
+          "cid": "24012"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#d8d050",
+      "observacion": "Aluminio se disuelve · H₂ visible",
+      "descripcion": "El aluminio reacciona con HCl disolviendo la capa de óxido protector.",
+      "pH": 2,
+      "deltaT": 8,
+      "energia": "Exotérmica"
+    },
+    "Cu|H2SO4c": {
+      "ecuacion": "Cu + 2 H₂SO₄(conc) → CuSO₄ + SO₂↑ + 2 H₂O",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "CuSO₄",
+          "cid": "24463"
+        },
+        {
+          "label": "SO₂",
+          "cid": "1119"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#40a8e0",
+      "observacion": "Solución azul · Gas SO₂ tóxico",
+      "descripcion": "El H₂SO₄ concentrado actúa como oxidante. El cobre no reacciona con ácido diluido.",
+      "pH": 1,
+      "deltaT": 15,
+      "energia": "Exotérmica"
+    },
+    "Fe|O2": {
+      "ecuacion": "4 Fe + 3 O₂ → 2 Fe₂O₃",
+      "tipo": "sintesis",
+      "tipoLabel": "Síntesis",
+      "productos": [
+        {
+          "label": "Fe₂O₃",
+          "cid": "518696"
+        }
+      ],
+      "colorHex": "#d07040",
+      "observacion": "Herrumbre rojiza · Proceso lento",
+      "descripcion": "Oxidación del hierro. A temperatura ambiente es lenta; se acelera con humedad.",
+      "pH": null,
+      "deltaT": 3,
+      "energia": "Exotérmica"
+    },
+    "Mg|O2": {
+      "ecuacion": "2 Mg + O₂ → 2 MgO",
+      "tipo": "sintesis",
+      "tipoLabel": "Síntesis",
+      "productos": [
+        {
+          "label": "MgO",
+          "cid": "14792"
+        }
+      ],
+      "colorHex": "#f0f0e0",
+      "observacion": "Llama blanca brillante · Luz intensa",
+      "descripcion": "El magnesio arde con una llama blanca cegadora. Reacción violenta y muy exotérmica.",
+      "pH": null,
+      "deltaT": 25,
+      "energia": "Exotérmica"
+    },
+    "C|O2": {
+      "ecuacion": "C + O₂ → CO₂",
+      "tipo": "sintesis",
+      "tipoLabel": "Combustión",
+      "productos": [
+        {
+          "label": "CO₂",
+          "cid": "280"
+        }
+      ],
+      "colorHex": "#a0a0a0",
+      "observacion": "Combustión · Brasa ardiente",
+      "descripcion": "Combustión completa del carbón. Libera dióxido de carbono y energía calorífica.",
+      "pH": null,
+      "deltaT": 20,
+      "energia": "Exotérmica"
+    },
+    "CH4|O2": {
+      "ecuacion": "CH₄ + 2 O₂ → CO₂ + 2 H₂O",
+      "tipo": "sintesis",
+      "tipoLabel": "Combustión",
+      "productos": [
+        {
+          "label": "CO₂",
+          "cid": "280"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#f0a040",
+      "observacion": "Llama azul · Gas natural ardiendo",
+      "descripcion": "Combustión completa del metano (gas natural). Base de estufas y calentadores domésticos.",
+      "pH": null,
+      "deltaT": 22,
+      "energia": "Exotérmica"
+    },
+    "AgNO3|NaCl": {
+      "ecuacion": "AgNO₃ + NaCl → AgCl↓ + NaNO₃",
+      "tipo": "precipitacion",
+      "tipoLabel": "Precipitación",
+      "productos": [
+        {
+          "label": "AgCl",
+          "cid": "23986"
+        },
+        {
+          "label": "NaNO₃",
+          "cid": "24243"
+        }
+      ],
+      "colorHex": "#c0a0e0",
+      "observacion": "Precipitado blanco de AgCl",
+      "descripcion": "Detección de Cl⁻ en análisis cualitativo. El AgCl es insoluble, precipita inmediatamente.",
+      "pH": 6,
+      "deltaT": -1,
+      "energia": "Endotérmica leve"
+    },
+    "AgNO3|HCl": {
+      "ecuacion": "AgNO₃ + HCl → AgCl↓ + HNO₃",
+      "tipo": "precipitacion",
+      "tipoLabel": "Precipitación",
+      "productos": [
+        {
+          "label": "AgCl",
+          "cid": "23986"
+        },
+        {
+          "label": "HNO₃",
+          "cid": "944"
+        }
+      ],
+      "colorHex": "#d0b0f0",
+      "observacion": "Precipitado blanco cuajoso",
+      "descripcion": "Mismo precipitado blanco de AgCl. Reacción típica en análisis gravimétrico de cloruros.",
+      "pH": 2,
+      "deltaT": -1,
+      "energia": "Endotérmica leve"
+    },
+    "BaCl2|H2SO4": {
+      "ecuacion": "BaCl₂ + H₂SO₄ → BaSO₄↓ + 2 HCl",
+      "tipo": "precipitacion",
+      "tipoLabel": "Precipitación",
+      "productos": [
+        {
+          "label": "BaSO₄",
+          "cid": "24414"
+        },
+        {
+          "label": "HCl",
+          "cid": "313"
+        }
+      ],
+      "colorHex": "#f0f0c0",
+      "observacion": "Precipitado blanco de BaSO₄",
+      "descripcion": "Detección de sulfatos. BaSO₄ es el precipitado blanco más insoluble en agua conocido.",
+      "pH": 1,
+      "deltaT": -2,
+      "energia": "Endotérmica"
+    },
+    "BaCl2|Na2CO3": {
+      "ecuacion": "BaCl₂ + Na₂CO₃ → BaCO₃↓ + 2 NaCl",
+      "tipo": "precipitacion",
+      "tipoLabel": "Precipitación",
+      "productos": [
+        {
+          "label": "BaCO₃",
+          "cid": "10219"
+        },
+        {
+          "label": "NaCl",
+          "cid": "5234"
+        }
+      ],
+      "colorHex": "#e0f0d0",
+      "observacion": "Precipitado blanco de BaCO₃",
+      "descripcion": "Precipitación de carbonato de bario. Se usa para identificar iones Ba²⁺ o CO₃²⁻.",
+      "pH": 7,
+      "deltaT": -1,
+      "energia": "Endotérmica leve"
+    },
+    "CO2|H2O": {
+      "ecuacion": "H₂O + CO₂ → H₂CO₃",
+      "tipo": "sintesis",
+      "tipoLabel": "Síntesis",
+      "productos": [
+        {
+          "label": "H₂CO₃",
+          "cid": "767"
+        }
+      ],
+      "colorHex": "#60a0e0",
+      "observacion": "Agua carbonatada · pH baja",
+      "descripcion": "El CO₂ disuelto forma ácido carbónico débil. Base de los refrescos y de la lluvia ácida.",
+      "pH": 4.5,
+      "deltaT": 0,
+      "energia": "Neutra"
+    },
+    "Ca|H2O": {
+      "ecuacion": "Ca + 2 H₂O → Ca(OH)₂ + H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "Ca(OH)₂",
+          "cid": "6093208"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#f0e8c0",
+      "observacion": "Reacción lenta · Burbujas H₂",
+      "descripcion": "El calcio reacciona con agua fría de forma lenta pero constante, produciendo hidróxido de calcio.",
+      "pH": 12,
+      "deltaT": 6,
+      "energia": "Exotérmica"
+    },
+    "H2O|Mg": {
+      "ecuacion": "Mg + 2 H₂O → Mg(OH)₂ + H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "Mg(OH)₂",
+          "cid": "73981"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#e8f0e0",
+      "observacion": "Muy lenta con agua fría",
+      "descripcion": "El magnesio reacciona muy lentamente con agua fría, pero rápidamente con vapor de agua.",
+      "pH": 10,
+      "deltaT": 3,
+      "energia": "Exotérmica"
+    },
+    "HCl|Na2CO3": {
+      "ecuacion": "Na₂CO₃ + 2 HCl → 2 NaCl + H₂O + CO₂↑",
+      "tipo": "sintesis",
+      "tipoLabel": "Síntesis + Gas",
+      "productos": [
+        {
+          "label": "NaCl",
+          "cid": "5234"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        },
+        {
+          "label": "CO₂",
+          "cid": "280"
+        }
+      ],
+      "colorHex": "#90d0f0",
+      "observacion": "Efervescencia de CO₂ visible",
+      "descripcion": "El carbonato de sodio reacciona con ácido liberando CO₂. Principio de algunos antiácidos.",
+      "pH": 5,
+      "deltaT": 3,
+      "energia": "Exotérmica"
+    },
+    "CaCO3|HCl": {
+      "ecuacion": "CaCO₃ + 2 HCl → CaCl₂ + H₂O + CO₂↑",
+      "tipo": "sintesis",
+      "tipoLabel": "Síntesis + Gas",
+      "productos": [
+        {
+          "label": "CaCl₂",
+          "cid": "24854"
+        },
+        {
+          "label": "CO₂",
+          "cid": "280"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#a0d4f0",
+      "observacion": "Efervescencia · Mármol o tiza",
+      "descripcion": "Reacción clásica del mármol/tiza con ácido. El CO₂ liberado es la efervescencia visible.",
+      "pH": 5,
+      "deltaT": 4,
+      "energia": "Exotérmica"
+    },
+    "H2O|H2O2": {
+      "ecuacion": "2 H₂O₂ → 2 H₂O + O₂↑",
+      "tipo": "descomposicion",
+      "tipoLabel": "Descomposición",
+      "productos": [
+        {
+          "label": "H₂O",
+          "cid": "962"
+        },
+        {
+          "label": "O₂",
+          "cid": "977"
+        }
+      ],
+      "colorHex": "#80d8f0",
+      "observacion": "Burbujas O₂ · Catalizada por Fe o MnO₂",
+      "descripcion": "El agua oxigenada se descompone liberando O₂. Con catalizador la reacción es espectacular.",
+      "pH": 7,
+      "deltaT": 5,
+      "energia": "Exotérmica"
+    },
+    "Fe|H2O|HCl": {
+      "ecuacion": "Fe + 2 HCl → FeCl₂ + H₂↑ (en solución)",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "FeCl₂",
+          "cid": "24458"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#c0a050",
+      "observacion": "Solución verde pálido · H₂",
+      "descripcion": "En solución acuosa. El agua actúa como disolvente. Solución final verde pálido.",
+      "pH": 3,
+      "deltaT": 4,
+      "energia": "Exotérmica"
+    },
+    "H2O|HCl|NaOH": {
+      "ecuacion": "HCl + NaOH → NaCl + H₂O (diluido)",
+      "tipo": "neutralizacion",
+      "tipoLabel": "Neutralización",
+      "productos": [
+        {
+          "label": "NaCl",
+          "cid": "5234"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#40c870",
+      "observacion": "En solución diluida · pH neutro",
+      "descripcion": "Idéntica neutralización ácido-base. El agua actúa como disolvente.",
+      "pH": 7,
+      "deltaT": 6,
+      "energia": "Exotérmica"
+    },
+    "H2O|KMnO4": {
+      "ecuacion": "4 KMnO₄ + 2 H₂O → 4 KOH + 4 MnO₂↓ + 3 O₂↑",
+      "tipo": "descomposicion",
+      "tipoLabel": "Descomposición",
+      "productos": [
+        {
+          "label": "MnO₂",
+          "cid": "14801"
+        },
+        {
+          "label": "KOH",
+          "cid": "14797"
+        },
+        {
+          "label": "O₂",
+          "cid": "977"
+        }
+      ],
+      "colorHex": "#9040b0",
+      "observacion": "Color violeta intenso · O₂ y precipitado",
+      "descripcion": "El permanganato de potasio es un fuerte oxidante. En agua libera O₂ y forma MnO₂ marrón.",
+      "pH": 10,
+      "deltaT": 5,
+      "energia": "Exotérmica"
+    },
+    "AgNO3|Cu": {
+      "ecuacion": "Cu + 2 AgNO₃ → Cu(NO₃)₂ + 2 Ag↓",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "Cu(NO₃)₂",
+          "cid": "24477"
+        },
+        {
+          "label": "Ag",
+          "cid": "104979"
+        }
+      ],
+      "colorHex": "#40a8e0",
+      "observacion": "Solución azul · Plata metálica depositada",
+      "descripcion": "El cobre desplaza a la plata. Se deposita plata brillante y la solución se vuelve azul.",
+      "pH": 5,
+      "deltaT": 3,
+      "energia": "Exotérmica"
+    },
+    "AgNO3|Zn": {
+      "ecuacion": "Zn + 2 AgNO₃ → Zn(NO₃)₂ + 2 Ag↓",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "Zn(NO₃)₂",
+          "cid": "24518"
+        },
+        {
+          "label": "Ag",
+          "cid": "104979"
+        }
+      ],
+      "colorHex": "#d0d8a0",
+      "observacion": "Plata depositada · Zinc se consume",
+      "descripcion": "El zinc más activo desplaza a la plata. Depósito de plata metálica sobre el zinc.",
+      "pH": 5,
+      "deltaT": 4,
+      "energia": "Exotérmica"
+    },
+    "AgNO3|Fe": {
+      "ecuacion": "Fe + 3 AgNO₃ → Fe(NO₃)₃ + 3 Ag↓",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "Fe(NO₃)₃",
+          "cid": "524892"
+        },
+        {
+          "label": "Ag",
+          "cid": "104979"
+        }
+      ],
+      "colorHex": "#c8a030",
+      "observacion": "Solución amarilla-marrón · Plata depositada",
+      "descripcion": "El hierro desplaza a la plata. La solución se vuelve amarillo-marrón por los iones Fe³⁺.",
+      "pH": 4,
+      "deltaT": 4,
+      "energia": "Exotérmica"
+    },
+    "H2SO4|Zn": {
+      "ecuacion": "Zn + H₂SO₄ → ZnSO₄ + H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "ZnSO₄",
+          "cid": "24424"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#c8d840",
+      "observacion": "Burbujas H₂ · Zinc se disuelve",
+      "descripcion": "El zinc desplaza al hidrógeno del H₂SO₄ diluido. Produce sulfato de zinc.",
+      "pH": 3,
+      "deltaT": 6,
+      "energia": "Exotérmica"
+    },
+    "Fe|H2SO4": {
+      "ecuacion": "Fe + H₂SO₄ → FeSO₄ + H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "FeSO₄",
+          "cid": "24415"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#b8d040",
+      "observacion": "Solución verde pálido · Burbujas H₂",
+      "descripcion": "El hierro reacciona con H₂SO₄ diluido produciendo sulfato ferroso verde y gas hidrógeno.",
+      "pH": 3,
+      "deltaT": 5,
+      "energia": "Exotérmica"
+    },
+    "Al|H2SO4": {
+      "ecuacion": "2 Al + 3 H₂SO₄ → Al₂(SO₄)₃ + 3 H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "Al₂(SO₄)₃",
+          "cid": "24403"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#d8e050",
+      "observacion": "Reacción lenta · H₂ visible al raspar óxido",
+      "descripcion": "El aluminio reacciona con H₂SO₄ diluido. La capa de Al₂O₃ frena la reacción inicialmente.",
+      "pH": 2,
+      "deltaT": 7,
+      "energia": "Exotérmica"
+    },
+    "Ca|H2SO4": {
+      "ecuacion": "Ca + H₂SO₄ → CaSO₄↓ + H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "CaSO₄",
+          "cid": "24928"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#f0f0d0",
+      "observacion": "Se pasiva rápido · CaSO₄ insoluble cubre el Ca",
+      "descripcion": "El CaSO₄ insoluble recubre la superficie y frena la reacción — fenómeno de pasivación.",
+      "pH": 4,
+      "deltaT": 5,
+      "energia": "Exotérmica"
+    },
+    "Mg|H2SO4": {
+      "ecuacion": "Mg + H₂SO₄ → MgSO₄ + H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "MgSO₄",
+          "cid": "24965"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#e8f0d0",
+      "observacion": "Reacción vigorosa · Mucho H₂",
+      "descripcion": "El magnesio reacciona rápidamente con H₂SO₄ diluido. Produce sulfato de magnesio (sal de Epsom).",
+      "pH": 2,
+      "deltaT": 10,
+      "energia": "Exotérmica"
+    },
+    "H3PO4|Zn": {
+      "ecuacion": "3 Zn + 2 H₃PO₄ → Zn₃(PO₄)₂↓ + 3 H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "Zn₃(PO₄)₂",
+          "cid": "73981"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#d0c840",
+      "observacion": "Precipitado blanco · H₂ lento",
+      "descripcion": "El ácido fosfórico reacciona con zinc. El fosfato de zinc insoluble frena la disolución.",
+      "pH": 4,
+      "deltaT": 4,
+      "energia": "Exotérmica"
+    },
+    "Fe|H3PO4": {
+      "ecuacion": "3 Fe + 2 H₃PO₄ → Fe₃(PO₄)₂↓ + 3 H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "Fe₃(PO₄)₂",
+          "cid": "14994"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#c8a840",
+      "observacion": "Reacción lenta · Capa protectora",
+      "descripcion": "El hierro reacciona con H₃PO₄ produciendo fosfato de hierro(II). Base del fosfatado anticorrosivo.",
+      "pH": 4,
+      "deltaT": 3,
+      "energia": "Exotérmica"
+    },
+    "Ca|HCl": {
+      "ecuacion": "Ca + 2 HCl → CaCl₂ + H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "CaCl₂",
+          "cid": "24854"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#f0e8c0",
+      "observacion": "Reacción vigorosa · Calor notable",
+      "descripcion": "El calcio es muy reactivo con los ácidos. Reacción más violenta que la del magnesio.",
+      "pH": 2,
+      "deltaT": 12,
+      "energia": "Exotérmica"
+    },
+    "Ca|H3PO4": {
+      "ecuacion": "3 Ca + 2 H₃PO₄ → Ca₃(PO₄)₂↓ + 3 H₂↑",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "Ca₃(PO₄)₂",
+          "cid": "24456"
+        },
+        {
+          "label": "H₂",
+          "cid": "783"
+        }
+      ],
+      "colorHex": "#f0f0d0",
+      "observacion": "Precipitado blanco · Base del hueso",
+      "descripcion": "El Ca₃(PO₄)₂ es el mineral principal del hueso y del esmalte dental.",
+      "pH": 5,
+      "deltaT": 4,
+      "energia": "Exotérmica"
+    },
+    "Al|H2SO4c": {
+      "ecuacion": "2 Al + 6 H₂SO₄(conc) → Al₂(SO₄)₃ + 3 SO₂↑ + 6 H₂O",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "Al₂(SO₄)₃",
+          "cid": "24403"
+        },
+        {
+          "label": "SO₂",
+          "cid": "1119"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#d8c840",
+      "observacion": "Gas SO₂ tóxico · Solo en caliente",
+      "descripcion": "A temperatura ambiente el Al se pasiva. Con calentamiento reacciona liberando SO₂.",
+      "pH": 1,
+      "deltaT": 14,
+      "energia": "Exotérmica"
+    },
+    "Zn|H2SO4c": {
+      "ecuacion": "Zn + 2 H₂SO₄(conc) → ZnSO₄ + SO₂↑ + 2 H₂O",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "ZnSO₄",
+          "cid": "24424"
+        },
+        {
+          "label": "SO₂",
+          "cid": "1119"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#c8c030",
+      "observacion": "SO₂ tóxico · H₂SO₄ conc como oxidante",
+      "descripcion": "Con H₂SO₄ concentrado el zinc no produce H₂ sino SO₂, porque el ácido actúa como oxidante fuerte.",
+      "pH": 1,
+      "deltaT": 13,
+      "energia": "Exotérmica"
+    },
+    "Fe|H2SO4c": {
+      "ecuacion": "Fe + 2 H₂SO₄(conc) → FeSO₄ + SO₂↑ + 2 H₂O",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "FeSO₄",
+          "cid": "24415"
+        },
+        {
+          "label": "SO₂",
+          "cid": "1119"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#b8b030",
+      "observacion": "Fe se pasiva en frío · Reacciona en caliente",
+      "descripcion": "El hierro se pasiva con H₂SO₄ conc en frío. En caliente sí reacciona produciendo SO₂.",
+      "pH": 1,
+      "deltaT": 12,
+      "energia": "Exotérmica"
+    },
+    "Mg|H2SO4c": {
+      "ecuacion": "Mg + H₂SO₄(conc) → MgSO₄ + SO₂↑ + H₂O",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "MgSO₄",
+          "cid": "24965"
+        },
+        {
+          "label": "SO₂",
+          "cid": "1119"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#e8e0a0",
+      "observacion": "Muy exotérmica · SO₂ tóxico",
+      "descripcion": "El magnesio reacciona vigorosamente con H₂SO₄ conc produciendo SO₂ en lugar de H₂.",
+      "pH": 1,
+      "deltaT": 18,
+      "energia": "Exotérmica"
+    },
+    "Ca|H2SO4c": {
+      "ecuacion": "Ca + H₂SO₄(conc) → CaSO₄↓ + SO₂↑ + H₂O",
+      "tipo": "redox",
+      "tipoLabel": "Óxido-Reducción",
+      "productos": [
+        {
+          "label": "CaSO₄",
+          "cid": "24928"
+        },
+        {
+          "label": "SO₂",
+          "cid": "1119"
+        },
+        {
+          "label": "H₂O",
+          "cid": "962"
+        }
+      ],
+      "colorHex": "#f0e8a0",
+      "observacion": "Pasivación rápida · SO₂",
+      "descripcion": "El CaSO₄ insoluble pasiva la superficie. Con H₂SO₄ conc también se libera SO₂.",
+      "pH": 2,
+      "deltaT": 8,
+      "energia": "Exotérmica"
+    
+  },
+  "CO2|NaOH": {
+    "ecuacion": "CO₂ + 2 NaOH → Na₂CO₃ + H₂O",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "Na₂CO₃", "cid": "24458"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#7fb3d3",
+    "observacion": "Absorción de CO₂ · Solución básica",
+    "descripcion": "El hidróxido de sodio absorbe CO₂ formando carbonato de sodio. Base del proceso industrial de captura de CO₂.",
+    "pH": 11,
+    "deltaT": 4,
+    "energia": "Exotérmica"
+  },
+  "CO2|KOH": {
+    "ecuacion": "CO₂ + 2 KOH → K₂CO₃ + H₂O",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "K₂CO₃", "cid": "11430"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#85c1e9",
+    "observacion": "Absorción de CO₂ · Similar a NaOH",
+    "descripcion": "El hidróxido de potasio reacciona con CO₂ formando carbonato de potasio. Reacción análoga a la del NaOH.",
+    "pH": 11,
+    "deltaT": 4,
+    "energia": "Exotérmica"
+  },
+  "NH3|O2": {
+    "ecuacion": "4 NH₃ + 3 O₂ → 2 N₂ + 6 H₂O",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "N₂", "cid": "947"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#a9dfbf",
+    "observacion": "Combustión del amoniaco · Llama amarilla",
+    "descripcion": "El amoniaco arde en oxígeno produciendo nitrógeno y agua. Con catalizador de platino produce NO (proceso Ostwald).",
+    "pH": null,
+    "deltaT": 20,
+    "energia": "Exotérmica"
+  },
+  "AgNO3|NaOH": {
+    "ecuacion": "AgNO₃ + NaOH → AgOH↓ + NaNO₃",
+    "tipo": "precipitacion",
+    "tipoLabel": "Precipitación",
+    "productos": [{"label": "AgOH", "cid": "14777"}, {"label": "NaNO₃", "cid": "24243"}],
+    "colorHex": "#d5d8dc",
+    "observacion": "Precipitado blanco-amarillento de AgOH",
+    "descripcion": "El hidróxido de plata precipita y se descompone rápido a Ag₂O marrón. Usado en análisis cualitativo.",
+    "pH": 8,
+    "deltaT": -1,
+    "energia": "Endotérmica leve"
+  },
+  "AgNO3|KOH": {
+    "ecuacion": "AgNO₃ + KOH → AgOH↓ + KNO₃",
+    "tipo": "precipitacion",
+    "tipoLabel": "Precipitación",
+    "productos": [{"label": "AgOH", "cid": "14777"}, {"label": "KNO₃", "cid": "24434"}],
+    "colorHex": "#d5d8dc",
+    "observacion": "Precipitado blanco-amarillento",
+    "descripcion": "El AgOH precipita y se descompone rápidamente a Ag₂O oscuro. Igual que con NaOH.",
+    "pH": 8,
+    "deltaT": -1,
+    "energia": "Endotérmica leve"
+  },
+  "AgNO3|NH3": {
+    "ecuacion": "AgNO₃ + 2 NH₃ → [Ag(NH₃)₂]NO₃",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "Ag(NH₃)₂NO₃", "cid": "61472"}],
+    "colorHex": "#d7bde2",
+    "observacion": "Complejo diaminoplata · Reactivo de Tollens",
+    "descripcion": "Forma el ion diaminoplata(I), base del reactivo de Tollens usado para detectar azúcares reductores.",
+    "pH": 9,
+    "deltaT": 3,
+    "energia": "Exotérmica"
+  },
+  "BaCl2|NaOH": {
+    "ecuacion": "BaCl₂ + 2 NaOH → Ba(OH)₂ + 2 NaCl",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "Ba(OH)₂", "cid": "6093260"}, {"label": "NaCl", "cid": "5234"}],
+    "colorHex": "#d6eaf8",
+    "observacion": "Sin precipitado · Solución fuertemente básica",
+    "descripcion": "Ba(OH)₂ es soluble, no precipita. La solución resultante es fuertemente básica.",
+    "pH": 13,
+    "deltaT": 2,
+    "energia": "Exotérmica"
+  },
+  "BaCl2|KOH": {
+    "ecuacion": "BaCl₂ + 2 KOH → Ba(OH)₂ + 2 KCl",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "Ba(OH)₂", "cid": "6093260"}, {"label": "KCl", "cid": "4873"}],
+    "colorHex": "#d6eaf8",
+    "observacion": "Sin precipitado · Solución muy básica",
+    "descripcion": "Ba(OH)₂ es soluble. Produce KCl y solución fuertemente básica sin cambio visual notable.",
+    "pH": 13,
+    "deltaT": 2,
+    "energia": "Exotérmica"
+  },
+  "CaCO3|NaOH": {
+    "ecuacion": "CaCO₃ + 2 NaOH → Ca(OH)₂ + Na₂CO₃",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "Ca(OH)₂", "cid": "6093208"}, {"label": "Na₂CO₃", "cid": "24458"}],
+    "colorHex": "#f4f6f7",
+    "observacion": "Reacción lenta · NaOH muy concentrado",
+    "descripcion": "Solo ocurre con NaOH muy concentrado y calor. Produce cal apagada y carbonato de sodio.",
+    "pH": 12,
+    "deltaT": 2,
+    "energia": "Exotérmica"
+  },
+  "H3PO4|KOH": {
+    "ecuacion": "H₃PO₄ + 3 KOH → K₃PO₄ + 3 H₂O",
+    "tipo": "neutralizacion",
+    "tipoLabel": "Neutralización",
+    "productos": [{"label": "K₃PO₄", "cid": "62657"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#a9cce3",
+    "observacion": "Triprotónico · Sin gas · Calor moderado",
+    "descripcion": "El ácido fosfórico triprotónico neutralizado por KOH. Produce fosfato de potasio, usado como fertilizante.",
+    "pH": 7,
+    "deltaT": 9,
+    "energia": "Exotérmica"
+  },
+  "H3PO4|NH3": {
+    "ecuacion": "H₃PO₄ + 3 NH₃ → (NH₄)₃PO₄",
+    "tipo": "neutralizacion",
+    "tipoLabel": "Neutralización",
+    "productos": [{"label": "(NH₄)₃PO₄", "cid": "517016"}],
+    "colorHex": "#a9dfbf",
+    "observacion": "Sal de amonio · Fertilizante NPK",
+    "descripcion": "El fosfato de amonio es un fertilizante de alto valor agrícola (NPK). Reacción usada industrialmente.",
+    "pH": 8,
+    "deltaT": 7,
+    "energia": "Exotérmica"
+  },
+  "Na2CO3|NaOH": {
+    "ecuacion": "Na₂CO₃ + NaOH → sin reacción neta",
+    "tipo": "sintesis",
+    "tipoLabel": "Sin reacción neta",
+    "productos": [{"label": "Na₂CO₃", "cid": "24458"}],
+    "colorHex": "#d6eaf8",
+    "observacion": "Sin cambio observable · Mezcla alcalina",
+    "descripcion": "Na₂CO₃ y NaOH coexisten en solución sin reaccionar. Mezcla usada en limpiadores alcalinos industriales.",
+    "pH": 12,
+    "deltaT": 0,
+    "energia": "Neutra"
+  },
+  "BaCl2|H3PO4": {
+    "ecuacion": "3 BaCl₂ + 2 H₃PO₄ → Ba₃(PO₄)₂↓ + 6 HCl",
+    "tipo": "precipitacion",
+    "tipoLabel": "Precipitación",
+    "productos": [{"label": "Ba₃(PO₄)₂", "cid": "16213827"}, {"label": "HCl", "cid": "313"}],
+    "colorHex": "#f0f0d0",
+    "observacion": "Precipitado blanco de Ba₃(PO₄)₂",
+    "descripcion": "El fosfato de bario es insoluble y precipita inmediatamente. Reacción usada para detectar iones fosfato en solución.",
+    "pH": 2,
+    "deltaT": -1,
+    "energia": "Endotérmica leve"
+  },
+  "AgNO3|H3PO4": {
+    "ecuacion": "3 AgNO₃ + H₃PO₄ → Ag₃PO₄↓ + 3 HNO₃",
+    "tipo": "precipitacion",
+    "tipoLabel": "Precipitación",
+    "productos": [{"label": "Ag₃PO₄", "cid": "66386"}, {"label": "HNO₃", "cid": "944"}],
+    "colorHex": "#f9e79f",
+    "observacion": "Precipitado amarillo brillante de Ag₃PO₄",
+    "descripcion": "El fosfato de plata forma un precipitado amarillo característico. Reacción de identificación de iones fosfato en análisis cualitativo.",
+    "pH": 2,
+    "deltaT": -1,
+    "energia": "Endotérmica leve"
+  },
+  "AgNO3|Na2CO3": {
+    "ecuacion": "2 AgNO₃ + Na₂CO₃ → Ag₂CO₃↓ + 2 NaNO₃",
+    "tipo": "precipitacion",
+    "tipoLabel": "Precipitación",
+    "productos": [{"label": "Ag₂CO₃", "cid": "11424"}, {"label": "NaNO₃", "cid": "24243"}],
+    "colorHex": "#fdebd0",
+    "observacion": "Precipitado amarillo pálido de Ag₂CO₃",
+    "descripcion": "El carbonato de plata precipita con color amarillo pálido. Se descompone con luz formando Ag metálica oscura.",
+    "pH": 7,
+    "deltaT": -1,
+    "energia": "Endotérmica leve"
+  },
+  "Fe|KMnO4": {
+    "ecuacion": "5 Fe + 3 KMnO₄ + 8 H₂SO₄ → 5 FeSO₄ + 3 MnSO₄ + K₂SO₄ + 8 H₂O",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "FeSO₄", "cid": "24415"}, {"label": "MnSO₄", "cid": "24580"}],
+    "colorHex": "#c0392b",
+    "observacion": "Decoloración del violeta a incoloro",
+    "descripcion": "El KMnO₄ (violeta) oxida al Fe²⁺ y se reduce a Mn²⁺ incoloro. Reacción base de las titulaciones permanganométricas.",
+    "pH": 1,
+    "deltaT": 6,
+    "energia": "Exotérmica"
+  },
+  "H2SO4|KMnO4": {
+    "ecuacion": "2 KMnO₄ + 5 H₂O₂ + 3 H₂SO₄ → 2 MnSO₄ + K₂SO₄ + 8 H₂O + 5 O₂↑",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "MnSO₄", "cid": "24580"}, {"label": "O₂", "cid": "977"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#7d3c98",
+    "observacion": "Violeta → incoloro · Burbujas O₂",
+    "descripcion": "El H₂SO₄ acidifica el medio para que KMnO₄ oxide al H₂O₂. Decoloración visible y liberación de oxígeno.",
+    "pH": 1,
+    "deltaT": 8,
+    "energia": "Exotérmica"
+  },
+  "HCl|KMnO4": {
+    "ecuacion": "2 KMnO₄ + 16 HCl → 2 KCl + 2 MnCl₂ + 5 Cl₂↑ + 8 H₂O",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "MnCl₂", "cid": "24544"}, {"label": "Cl₂", "cid": "24526"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#a569bd",
+    "observacion": "Gas Cl₂ amarillo-verdoso tóxico · Violeta desaparece",
+    "descripcion": "El HCl reduce al KMnO₄ liberando cloro gaseoso tóxico. Reacción peligrosa — nunca mezclar en laboratorio sin ventilación.",
+    "pH": 1,
+    "deltaT": 10,
+    "energia": "Exotérmica"
+  },
+  "Fe|H2O2": {
+    "ecuacion": "2 Fe²⁺ + H₂O₂ + 2 H⁺ → 2 Fe³⁺ + 2 H₂O",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "Fe³⁺", "cid": "29936"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#e67e22",
+    "observacion": "Solución marrón-naranja · Reacción de Fenton",
+    "descripcion": "El Fe²⁺ cataliza la descomposición de H₂O₂ generando radicales OH (reacción de Fenton). Usada en tratamiento de aguas residuales.",
+    "pH": 3,
+    "deltaT": 5,
+    "energia": "Exotérmica"
+  },
+  "Cu|H2O2": {
+    "ecuacion": "Cu + H₂O₂ → CuO + H₂O",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "CuO", "cid": "14829"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#2e4053",
+    "observacion": "Cobre se oscurece · Óxido negro CuO",
+    "descripcion": "El cobre se oxida con H₂O₂ formando óxido de cobre(II) negro en la superficie metálica.",
+    "pH": 7,
+    "deltaT": 4,
+    "energia": "Exotérmica"
+  },
+  "H2O2|KMnO4": {
+    "ecuacion": "2 KMnO₄ + 5 H₂O₂ → 2 MnO₂↓ + K₂O + 5 O₂↑ + 5 H₂O",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "MnO₂", "cid": "14801"}, {"label": "O₂", "cid": "977"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#6c3483",
+    "observacion": "Espuma intensa · Violeta → marrón · O₂",
+    "descripcion": "Reacción espectacular: el KMnO₄ cataliza la descomposición de H₂O₂ con abundante espuma y liberación de O₂.",
+    "pH": 7,
+    "deltaT": 10,
+    "energia": "Exotérmica"
+  },
+  "H2O2|NaOH": {
+    "ecuacion": "H₂O₂ + NaOH → NaHO₂ + H₂O",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "NaHO₂", "cid": "516904"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#d6eaf8",
+    "observacion": "Sin cambio visual · Medio básico acelera descomposición",
+    "descripcion": "En medio básico el H₂O₂ forma el ion perhidroxilo. El NaOH acelera la descomposición espontánea del peróxido.",
+    "pH": 10,
+    "deltaT": 2,
+    "energia": "Exotérmica"
+  },
+  "Al|KOH": {
+    "ecuacion": "2 Al + 2 KOH + 2 H₂O → 2 KAlO₂ + 3 H₂↑",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "KAlO₂", "cid": "14789"}, {"label": "H₂", "cid": "783"}],
+    "colorHex": "#d5f5e3",
+    "observacion": "Burbujas H₂ · Aluminio se disuelve en base",
+    "descripcion": "El aluminio es anfótero: reacciona tanto con ácidos como con bases fuertes. Libera H₂ y forma aluminato de potasio soluble.",
+    "pH": 13,
+    "deltaT": 9,
+    "energia": "Exotérmica"
+  },
+  "Al|NaOH": {
+    "ecuacion": "2 Al + 2 NaOH + 2 H₂O → 2 NaAlO₂ + 3 H₂↑",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "NaAlO₂", "cid": "14766"}, {"label": "H₂", "cid": "783"}],
+    "colorHex": "#d5f5e3",
+    "observacion": "H₂ visible · Al se disuelve en NaOH",
+    "descripcion": "Reacción característica del aluminio anfótero con bases. Produce aluminato de sodio y H₂ gaseoso. Notable en limpiadores de desagüe.",
+    "pH": 13,
+    "deltaT": 9,
+    "energia": "Exotérmica"
+  },
+  "NaOH|Zn": {
+    "ecuacion": "Zn + 2 NaOH → Na₂ZnO₂ + H₂↑",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "Na₂ZnO₂", "cid": "14742"}, {"label": "H₂", "cid": "783"}],
+    "colorHex": "#d6eaf8",
+    "observacion": "Zinc se disuelve · Burbujas H₂",
+    "descripcion": "El zinc también es anfótero. Reacciona con NaOH concentrado produciendo zincato de sodio e hidrógeno.",
+    "pH": 13,
+    "deltaT": 7,
+    "energia": "Exotérmica"
+  },
+  "KOH|Zn": {
+    "ecuacion": "Zn + 2 KOH → K₂ZnO₂ + H₂↑",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "K₂ZnO₂", "cid": "14789"}, {"label": "H₂", "cid": "783"}],
+    "colorHex": "#d5f5e3",
+    "observacion": "Zinc anfótero · H₂ visible",
+    "descripcion": "El zinc reacciona con KOH concentrado igual que con NaOH. Produce zincato de potasio e hidrógeno gaseoso.",
+    "pH": 13,
+    "deltaT": 7,
+    "energia": "Exotérmica"
+  },
+  "Ca|Na2CO3": {
+    "ecuacion": "Ca + Na₂CO₃ → CaCO₃↓ + 2 Na",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "CaCO₃", "cid": "10112"}, {"label": "Na", "cid": "5360545"}],
+    "colorHex": "#f0f0e0",
+    "observacion": "Precipitado blanco · Reacción a alta temperatura",
+    "descripcion": "El calcio desplaza al sodio del carbonato en condiciones de alta temperatura. Produce carbonato de calcio insoluble.",
+    "pH": null,
+    "deltaT": 8,
+    "energia": "Exotérmica"
+  },
+  "CaCO3|H2SO4": {
+    "ecuacion": "CaCO₃ + H₂SO₄ → CaSO₄↓ + H₂O + CO₂↑",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis + Gas",
+    "productos": [{"label": "CaSO₄", "cid": "24928"}, {"label": "CO₂", "cid": "280"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#f5f5f0",
+    "observacion": "Efervescencia inicial · Se frena por CaSO₄",
+    "descripcion": "El H₂SO₄ diluido reacciona con mármol liberando CO₂, pero el CaSO₄ insoluble cubre la superficie y frena la reacción.",
+    "pH": 4,
+    "deltaT": 3,
+    "energia": "Exotérmica"
+  },
+  "CaCO3|H2SO4c": {
+    "ecuacion": "CaCO₃ + H₂SO₄(conc) → CaSO₄↓ + H₂O + CO₂↑",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis + Gas",
+    "productos": [{"label": "CaSO₄", "cid": "24928"}, {"label": "CO₂", "cid": "280"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#f0eed0",
+    "observacion": "Pasivación inmediata por CaSO₄",
+    "descripcion": "Con H₂SO₄ concentrado la pasivación es casi instantánea. El CaSO₄ (yeso) cubre la superficie bloqueando la reacción.",
+    "pH": 2,
+    "deltaT": 4,
+    "energia": "Exotérmica"
+  },
+  "CH4|H2O": {
+    "ecuacion": "CH₄ + H₂O → CO + 3 H₂",
+    "tipo": "descomposicion",
+    "tipoLabel": "Descomposición",
+    "productos": [{"label": "CO", "cid": "281"}, {"label": "H₂", "cid": "783"}],
+    "colorHex": "#fdebd0",
+    "observacion": "Vapor + metano · Solo a alta temperatura",
+    "descripcion": "Reformado de vapor: el metano reacciona con vapor de agua a ~900°C produciendo gas de síntesis (CO + H₂). Base industrial del hidrógeno.",
+    "pH": null,
+    "deltaT": -18,
+    "energia": "Endotérmica"
+  },
+  "CO2|Mg": {
+    "ecuacion": "2 Mg + CO₂ → 2 MgO + C",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "MgO", "cid": "14792"}, {"label": "C", "cid": "5462310"}],
+    "colorHex": "#f0efe8",
+    "observacion": "Mg arde incluso en CO₂ · Llama blanca",
+    "descripcion": "El magnesio es tan reactivo que arde dentro de CO₂, reduciendo el carbono. Por esto NO se apaga con CO₂ un incendio de magnesio.",
+    "pH": null,
+    "deltaT": 22,
+    "energia": "Exotérmica"
+  },
+  "C|H2O": {
+    "ecuacion": "C + H₂O → CO + H₂",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "CO", "cid": "281"}, {"label": "H₂", "cid": "783"}],
+    "colorHex": "#aab7b8",
+    "observacion": "Gas de agua · Solo a 1000°C",
+    "descripcion": "El carbón incandescente reacciona con vapor de agua produciendo gas de agua (CO + H₂). Proceso histórico de producción de combustible gaseoso.",
+    "pH": null,
+    "deltaT": -12,
+    "energia": "Endotérmica"
+  },
+  "Ca|O2": {
+    "ecuacion": "2 Ca + O₂ → 2 CaO",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "CaO", "cid": "14778"}],
+    "colorHex": "#fef9e7",
+    "observacion": "Llama naranja · Cal viva resultante",
+    "descripcion": "El calcio arde en oxígeno produciendo óxido de calcio (cal viva). Reacción exotérmica usada en la industria de la construcción.",
+    "pH": null,
+    "deltaT": 18,
+    "energia": "Exotérmica"
+  },
+  "Al|O2": {
+    "ecuacion": "4 Al + 3 O₂ → 2 Al₂O₃",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "Al₂O₃", "cid": "9989226"}],
+    "colorHex": "#eaeded",
+    "observacion": "Capa protectora de alúmina · Lenta en frío",
+    "descripcion": "A temperatura ambiente forma una capa fina de Al₂O₃ que protege al metal. Con polvo de aluminio y calor es violenta (termita).",
+    "pH": null,
+    "deltaT": 16,
+    "energia": "Exotérmica"
+  },
+  "Cu|O2": {
+    "ecuacion": "2 Cu + O₂ → 2 CuO",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "CuO", "cid": "14829"}],
+    "colorHex": "#2e4053",
+    "observacion": "Superficie negra de CuO · Proceso lento",
+    "descripcion": "El cobre se oxida lentamente al aire formando óxido de cobre(II) negro. Con calor el proceso es mucho más rápido.",
+    "pH": null,
+    "deltaT": 5,
+    "energia": "Exotérmica"
+  },
+  "CO2|Ca": {
+    "ecuacion": "Ca + CO₂ → CaO + C",
+    "tipo": "redox",
+    "tipoLabel": "Óxido-Reducción",
+    "productos": [{"label": "CaO", "cid": "14778"}, {"label": "C", "cid": "5462310"}],
+    "colorHex": "#f0ebe0",
+    "observacion": "Solo a alta temperatura",
+    "descripcion": "El calcio metálico reduce el CO₂ a temperatura elevada, produciendo cal viva y carbón elemental.",
+    "pH": null,
+    "deltaT": 10,
+    "energia": "Exotérmica"
+  },
+
+  "H2SO4|Na2CO3": {
+    "ecuacion": "Na₂CO₃ + H₂SO₄ → Na₂SO₄ + H₂O + CO₂↑",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis + Gas",
+    "productos": [{"label": "Na₂SO₄", "cid": "24430"}, {"label": "CO₂", "cid": "280"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#85c1e9",
+    "observacion": "Efervescencia de CO₂",
+    "descripcion": "Misma reacción desde el lado del ácido. Efervescencia visible al mezclar soda con ácido sulfúrico diluido.",
+    "pH": 6,
+    "deltaT": 4,
+    "energia": "Exotérmica"
+  },
+  "CaCO3|H3PO4": {
+    "ecuacion": "3 CaCO₃ + 2 H₃PO₄ → Ca₃(PO₄)₂↓ + 3 H₂O + 3 CO₂↑",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis + Gas",
+    "productos": [{"label": "Ca₃(PO₄)₂", "cid": "24456"}, {"label": "CO₂", "cid": "280"}, {"label": "H₂O", "cid": "962"}],
+    "colorHex": "#f5eef8",
+    "observacion": "Efervescencia · Precipitado blanco",
+    "descripcion": "El H₃PO₄ reacciona con CaCO₃ liberando CO₂ y formando fosfato de calcio, principal mineral óseo.",
+    "pH": 5,
+    "deltaT": 3,
+    "energia": "Exotérmica"
+  },
+  "NH3|Na2CO3": {
+    "ecuacion": "NH₃ + Na₂CO₃ → NaHCO₃ + NaNH₂",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "NaHCO₃", "cid": "516892"}, {"label": "NaNH₂", "cid": "24533"}],
+    "colorHex": "#d5f5e3",
+    "observacion": "Reacción lenta · En solución acuosa",
+    "descripcion": "En solución el NH₃ reacciona débilmente con carbonato de sodio. Base del proceso Solvay para producción industrial de soda.",
+    "pH": 10,
+    "deltaT": 1,
+    "energia": "Exotérmica"
+  },
+  "C|Fe": {
+    "ecuacion": "Fe₃C (cementita) se forma a >700°C",
+    "tipo": "sintesis",
+    "tipoLabel": "Síntesis",
+    "productos": [{"label": "Fe₃C", "cid": "10009325"}],
+    "colorHex": "#717d7e",
+    "observacion": "Solo a alta temperatura · Base del acero",
+    "descripcion": "El carbono se disuelve en hierro a alta temperatura formando cementita (Fe₃C). Este proceso es la base metalúrgica de la producción de acero.",
+    "pH": null,
+    "deltaT": 5,
+    "energia": "Exotérmica"
+  },
+  "Fe|Mg": {
+    "ecuacion": "Fe + Mg → sin reacción en condiciones normales",
+    "tipo": "sintesis",
+    "tipoLabel": "Sin reacción neta",
+    "productos": [{"label": "Fe", "cid": "23925"}, {"label": "Mg", "cid": "5462224"}],
+    "colorHex": "#e5e8e8",
+    "observacion": "Sin reacción · Dos metales inertes entre sí",
+    "descripcion": "Dos metales sólidos no reaccionan entre sí en condiciones normales de laboratorio sin electrolito ni temperatura extrema.",
+    "pH": null,
+    "deltaT": 0,
+    "energia": "Neutra"
+  }
+}
+  
+}
+
